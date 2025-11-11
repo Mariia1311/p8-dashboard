@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | ��������� �8</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="dashboard-container">
+
+        <div class="user-card-wrapper">
+            <div class="user-profile">
+                <img src="images/avatar_male.png" alt="������ ������" class="profile-avatar">
+                <div class="user-info">
+                    <p class="report-for">Report for</p>
+                    <h1 class="user-name">Jeremy Robson</h1>
+                </div>
+            </div>
+
+            <div class="time-switches">
+                <button class="switch-btn" data-timeframe="daily">Daily</button>
+                <button class="switch-btn active" data-timeframe="weekly">Weekly</button>
+                <button class="switch-btn" data-timeframe="monthly">Monthly</button>
+            </div>
+        </div>
+
+        <div class="activity-grid" id="activityGrid">
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
